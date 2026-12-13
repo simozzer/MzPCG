@@ -158,4 +158,4 @@ DEPTH, MIX and LEVEL are smoothed over 10 ms, so automating them doesn't zip.
 
 Created by Simon Moscrop. Free software under the GNU AGPL v3; see [LICENSE](LICENSE).
 
-An ALG SOFTWARE® project.
+ALG SOFTWARE® is a registered trademark of Simon Moscrop.
